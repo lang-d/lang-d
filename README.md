@@ -1,11 +1,13 @@
 # Hi, I'm lang-d — Builder of AgentPulse Studio
 
-I build **tiny, zero-dependency, 100% local** productivity converters that generate native editable Microsoft Office documents (.pptx, .xlsx, .docx) directly inside your browser, offline HTML file, CLI, or IDE — **zero cloud uploads, zero Pandoc, zero subscriptions**.
+I build **tiny, zero-dependency, 100% local** productivity converters that generate native editable Microsoft Office documents (.pptx, .xlsx, .docx) directly inside your browser, offline HTML file, CLI, MCP host, or IDE — **zero cloud uploads, zero Pandoc, zero Python, zero subscriptions**.
 
-## All-in-One Offline Portable Suite (NEW)
+## All-in-One Offline Suite & Zero-Dependency MCP Server
 
-- **[AgentPulse Portable Suite v1.0.0](https://lang-d.github.io/agentpulse-suite/)** — **218 KB single-file offline HTML + zero-dep Node CLI** bundling all 4 engines below (ile:// ready for IT-locked laptops, EN/中文 UI):
+- **[AgentPulse Portable Suite v1.0.0](https://lang-d.github.io/agentpulse-suite/)** — **218 KB single-file offline HTML + zero-dep Node CLI** bundling all 4 engines (ile:// ready for IT-locked laptops, EN/中文 UI):
   - [Direct Release Download (HTML + ZIP + CLI)](https://github.com/lang-d/agentpulse-suite/releases/tag/v1.0.0) · [中文专页](https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html)
+- **[AgentPulse Office MCP v1.0.0](https://github.com/lang-d/agentpulse-office-mcp)** — **56 KB zero-dependency stdio MCP server** for Claude Desktop, Cursor, Windsurf, Cline, VS Code Copilot & Antigravity (no Python/Docker/Office needed, includes SKILL.md, glama.json & Dockerfile):
+  - [Release v1.0.0 ZIP](https://github.com/lang-d/agentpulse-office-mcp/releases/tag/v1.0.0)
 
 ## Individual Live Web Tools & Extensions
 
