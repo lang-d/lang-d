@@ -7,7 +7,7 @@ I build **tiny, zero-dependency, 100% local** productivity converters that gener
 - **[AgentPulse Portable Suite v1.0.0](https://lang-d.github.io/agentpulse-suite/)** — **218 KB single-file offline HTML + zero-dep Node CLI** bundling all 4 engines (ile:// ready for IT-locked laptops, EN/中文 UI):
   - [Direct Release Download (HTML + ZIP + CLI)](https://github.com/lang-d/agentpulse-suite/releases/tag/v1.0.0) · [中文专页](https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html)
 - **[AgentPulse Office MCP v1.0.0](https://github.com/lang-d/agentpulse-office-mcp)** — **56 KB zero-dependency stdio MCP server** for Claude Desktop, Cursor, Windsurf, Cline, VS Code Copilot & Antigravity (no Python/Docker/Office needed, includes SKILL.md, glama.json & Dockerfile):
-  - [Release v1.0.0 ZIP](https://github.com/lang-d/agentpulse-office-mcp/releases/tag/v1.0.0)
+  - [Release v1.0.0 ZIP](https://github.com/lang-d/agentpulse-office-mcp/releases/tag/v1.0.0) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=agentpulse-office-mcp) · [TensorBlock Index](https://tensorblock.co/mcp/servers/github-lang-d-agentpulse-office-mcp-3fc7f124)
 
 ## Individual Live Web Tools & Extensions
 
