@@ -19,7 +19,7 @@ I build **tiny, zero-dependency, 100% local** productivity converters that gener
 | **SpecSnap** | OpenAPI 3.x (JSON/YAML), Swagger 2.0 & Postman v2.1 → **Word API Specs (.docx)** + **4-Sheet Excel Matrices (.xlsx)** | [Try Online](https://lang-d.github.io/specsnap/) | [Edge (Live)](https://microsoftedge.microsoft.com/addons/detail/jfaclaalhbdfppnmmooedmpfmlkheifh) · [VS Code (Live)](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.specsnap-api) |
 | **SchemaSnap** | SQL DDL (MySQL/PG/SQLite), Prisma & DBML → **Word Data Dictionaries (.docx)** + **4-Sheet Excel (.xlsx)** + **Mermaid ER** | [Try Online](https://lang-d.github.io/schemasnap/) | [v1.0.0 `.vsix` / `.zip`](https://github.com/lang-d/schemasnap/releases/tag/v1.0.0) · Firefox AMO in review |
 
-**[All-Access Pro Bundle — Unlock All 5 Tools Forever ($24.90 one-time, save 34% vs. 3 singles) →](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)**
+**[All-Access Pro Bundle — Unlock All 5 Tools Forever ($24.90 one-time, save 34% vs. 3 singles) →](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)** · [Browse All Products (Storefront)](https://www.creem.io/stores/chat2office)
 
 - Or buy individually: [Chat2Office ($9.90)](https://www.creem.io/product/prod_6ISWKwTudwTnpB5vGsYQwN) · [TableSnap ($12.90)](https://www.creem.io/product/prod_79DNaxPBOszkiGXMWEFqNv) · [SlideSnap ($14.90)](https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB)
 - Free daily tier on every tool with zero login
