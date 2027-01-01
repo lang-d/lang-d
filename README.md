@@ -2,12 +2,14 @@
 
 I build **tiny, zero-dependency, 100% local** productivity converters that generate native editable Microsoft Office documents (`.pptx`, `.xlsx`, `.docx`) directly inside your browser, offline HTML file, CLI, MCP host, or IDE — **zero cloud uploads, zero Pandoc, zero Python, zero subscriptions**.
 
+> **New Year 2027 Launch Offer (ends Jan 6, max 25 redemptions):** use code **`NEWYEAR27`** for **20% off -> `$19.92` flat** (tax included, regular `$24.90` one-time). **[All-Access Pro Bundle (All 6 Tools + MCP)](https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk)** · [Portable Suite on itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp) · [Creem Storefront](https://www.creem.io/stores/chat2office)
+
 ## All-in-One Offline Suite & Zero-Dependency MCP Server
 
 - **[AgentPulse Portable Suite v1.2.0](https://lang-d.github.io/agentpulse-suite/)** — **285 KB single-file offline HTML + zero-dep Node CLI** bundling all **6 engines** (`file://` ready for IT-locked laptops, EN/中文 UI):
-  - [Direct Release Download (HTML + ZIP + CLI)](https://github.com/lang-d/agentpulse-suite/releases/tag/v1.2.0) · [中文专页](https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html) · [SQL Data Dictionary](https://lang-d.github.io/agentpulse-suite/offline-sql-to-word-excel-data-dictionary.html)
+  - [Direct Release Download (HTML + ZIP + CLI)](https://github.com/lang-d/agentpulse-suite/releases/tag/v1.2.0) · [itch.io](https://lang-d.itch.io/agentpulse-portable-suite) · [中文专页](https://lang-d.github.io/agentpulse-suite/offline-office-suite-zh.html) · [SQL Data Dictionary](https://lang-d.github.io/agentpulse-suite/offline-sql-to-word-excel-data-dictionary.html)
 - **[AgentPulse Office MCP v1.2.1](https://github.com/lang-d/agentpulse-office-mcp)** — **7-tool zero-dependency stdio MCP server** for Claude Desktop, Cursor, Windsurf, Cline, VS Code Copilot & Antigravity (no Python/Docker/Office needed, includes `SKILL.md`, `glama.json` & `Dockerfile`):
-  - [Release v1.2.1 (`.mcpb` + ZIP)](https://github.com/lang-d/agentpulse-office-mcp/releases/tag/v1.2.1) · [Official MCP Registry (`v1.2.1`)](https://registry.modelcontextprotocol.io/v0/servers?search=agentpulse-office-mcp) · [TensorBlock Index](https://tensorblock.co/mcp/servers/github-lang-d-agentpulse-office-mcp-3fc7f124)
+  - [Release v1.2.1 (`.mcpb` + ZIP)](https://github.com/lang-d/agentpulse-office-mcp/releases/tag/v1.2.1) · [Official MCP Registry (`v1.2.1`)](https://registry.modelcontextprotocol.io/v0/servers?search=agentpulse-office-mcp) · [TensorBlock Index](https://tensorblock.co/mcp/servers/github-lang-d-agentpulse-office-mcp-3fc7f124) · [LobeHub MCP](https://lobehub.com/mcp/lang-d-agentpulse-office-mcp)
 
 ## Individual Live Web Tools & Extensions
 
